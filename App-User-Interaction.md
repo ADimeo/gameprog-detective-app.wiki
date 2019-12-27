@@ -54,8 +54,8 @@ Fields: DataType
 
 **Server:**
 
-- fetchUserTasks(user): Task[]
-- fetchBackgroundDataRequests(user): BackgroundDataRequest[]
-- uploadData(user, data)
-- isTaskFinished(user, taskid): bool | string
+- `/user/<user_id>/fetchUserTasks`: fetchUserTasks(user): Task[]
+- `/user/<user_id>/fetchBackgroundDataRequests`: fetchBackgroundDataRequests(user): BackgroundDataRequest[]
+- `/user/<user_id>/data', methods=['POST']`: uploadData(user, data)
+- `/user/<user_id>/task/<task_id>/finished`: isTaskFinished(user, taskid): bool | string
 
